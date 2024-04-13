@@ -1,5 +1,7 @@
 To register the app as a device owner, (which is needed to gather security- and network logs) follow these steps:
 
+### Steps
+
 1. **Install ADB**:
    - Ensure that ADB is installed on your computer. If not, you can download and install it from the [Android developer site](https://developer.android.com/tools/releases/platform-tools#downloads).
 
